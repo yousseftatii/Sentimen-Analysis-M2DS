@@ -451,11 +451,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Youssef Tati**
 - M2 Data Science Student @ ENSIT
-- [GitHub Profile](https://github.com/yourusername)
+- [GitHub Profile](https://github.com/yousseftatii)
 
 **Mohaned Barka**
 - M2 Data Science Student @ ENSIT
-- [GitHub Profile](https://github.com/mohanedbarka)
+- [GitHub Profile](https://github.com/mvhaned)
 
 ---
 
