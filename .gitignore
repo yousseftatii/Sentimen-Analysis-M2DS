@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Data files (keep structure, ignore large files)
+*.csv.gz
+*.parquet
+*.h5
+*.hdf5
+
+# Model files (keep directory, ignore large model files)
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Reports (optional - uncomment to ignore generated reports)
+reports/*.png
+reports/*.jpg
+reports/*.csv
+
+# Preprocessed data
+data/preprocessed_data.pkl
+data/*.pkl
+
+# NLTK data (usually stored globally)
+nltk_data/
+
+# TensorFlow
+*.ckpt
+checkpoint
+*.index
+*.meta
+events.out.tfevents.*
+
+# PyTorch
+*.pt
+
+# Environment variables
+.env
+.env.local
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Testing
+.pytest_cache/
+.tox/

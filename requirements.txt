@@ -1,0 +1,32 @@
+# Core Dependencies
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+scikit-learn>=1.3.0,<2.0.0
+
+# Natural Language Processing
+nltk>=3.8.1
+regex>=2023.0.0
+
+# Deep Learning
+tensorflow>=2.19.0,<3.0.0
+keras>=3.0.0
+
+# Visualization
+matplotlib>=3.7.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
+ipywidgets>=8.1.0
+
+# Utilities
+tqdm>=4.66.0
+joblib>=1.3.0
+
+# Optional: For additional features
+# plotly>=5.18.0  # Interactive visualizations
+# wordcloud>=1.9.0  # Word cloud generation
+# transformers>=4.35.0  # BERT and transformer models
+# torch>=2.1.0  # PyTorch (if using transformer models)
